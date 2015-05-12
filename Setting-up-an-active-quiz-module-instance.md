@@ -4,11 +4,11 @@
 
 <div id="doc-summary">How to set up a realtime quiz in Moodle.</div>
 
-<div>1\. <span class="Apple-tab-span" style="white-space:pre"></span>Turn editing on by clicking the **Turn editing on** button at the top right hand side of the page. <span>![](/images/group53/48197/ScreenShot2015-03-10at7.56.01AM.png)</span></div>
+<div>1\. <span class="Apple-tab-span" style="white-space:pre"></span>Turn editing on by clicking the **Turn editing on** button at the top right hand side of the page. <span>![](https://kb.wisc.edu/images/group53/48197/ScreenShot2015-03-10at7.56.01AM.png)</span></div>
 
 <div>2\. <span class="Apple-tab-span" style="white-space:pre"></span>In the desired week/topic, click the **Add an activity** and select **Realtime Quiz.** </div>
 
-<div><span>![](/images/group53/48197/ScreenShot2015-02-23at7.22.32AM.png)</span></div>
+<div><span>![](https://kb.wisc.edu/images/group53/48197/ScreenShot2015-02-23at7.22.32AM.png)</span></div>
 
 <div>3\. <span class="Apple-tab-span" style="white-space: pre;"></span>**General**</div>
 
